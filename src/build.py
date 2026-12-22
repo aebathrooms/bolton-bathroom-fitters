@@ -89,7 +89,7 @@ def form(tag='h2', title='Tell Adrian about your bathroom', bare=False):
     who = f'<p class="who">Bolton Bathroom Fitters is run by {ORG}, company number 11965776.</p>' if tag == 'h1' else ''
     opts = ''.join(f'<option>{s["name"]}</option>' for s in services)
     side = f'''<div class="talk"><{tag}>{title}</{tag}><ol class="next"><li>Adrian rings you to arrange a time.</li><li>He visits, measures up and checks the pipes and walls. It’s free.</li><li>You get a quote, with no obligation.</li></ol><p>Rather talk now? Every day, 8am to 6pm.</p><div class="ways">{phone()}{whats()}<a class="u" href="mailto:{EMAIL}">Email instead</a></div>{who}</div>'''
-    return f'''{"" if bare else '<section class="ask sky" id="quote"><div class="wrap cols" id="freeQ">' + side}<form id="enquiry" action="/api/enquiry" method="post"><h2>Request a free visit</h2><p id="demo" hidden>Preview only. Try the form if you like, nothing gets sent.</p>
+    return f'''{"" if bare else '<section class="ask sky" id="quote"><div class="wrap cols" id="freeQ">' + side}<form id="enquiry" action="/api/enquiry" method="post"><h2>Request a free visit</h2><p id="demo" hidden></p>
 <label>What are you planning?<span class="select"><select name="service"><option>Help me decide</option>{opts}</select>{ic("down")}</span></label>
 <div class="row"><label>Your name<input name="name" autocomplete="name" required minlength="2" maxlength="80"></label><label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="24" required></label></div>
 <label>Town or postcode<input autocomplete="postal-code" name="area" maxlength="80" required></label>

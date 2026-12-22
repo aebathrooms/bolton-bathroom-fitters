@@ -187,7 +187,7 @@
   retext('Hi Adrian, could we arrange a visit? ' + text);
  }
  const say = (text, bad) => { status.textContent = text; status.classList.toggle('error', !!bad); };
- $('#demo').hidden = live; submit.disabled = false;
+ if (!live) { $('#demo').textContent = 'Preview only. Try the form if you like, nothing gets sent.'; $('#demo').hidden = false; } submit.disabled = false;
  const phone = field('phone');
  phone.addEventListener('input', () => phone.setCustomValidity(''));
  form.addEventListener('input', () => say(''));
