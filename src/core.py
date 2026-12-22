@@ -16,7 +16,7 @@ UPDATED = date(2026, 12, 22)  # Change when the copy changes.
 # The tag container that was already on this domain. It loads only after a visitor accepts cookies.
 GTM = 'GTM-5C66XMT6'
 # Public Web3Forms key for this site. Leave empty to use the Cloudflare function in functions/api instead.
-FORM_KEY = ''
+FORM_KEY = 'da2e71d8-545a-4a9b-80d9-38fd5791afdc'
 # Published on AE's main site. The line disappears by itself when the policy runs out.
 INSURED_UNTIL = date(2027, 10, 23)
 INSURED = date.today() < INSURED_UNTIL
