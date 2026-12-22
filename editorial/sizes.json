@@ -1,0 +1,337 @@
+{
+  "0-0": [
+    "cloakroom-toilet-westhoughton-1",
+    1162,
+    1550
+  ],
+  "0-1": [
+    "cloakroom-toilet-westhoughton-2",
+    946,
+    1193
+  ],
+  "0-2": [
+    "cloakroom-toilet-westhoughton-3",
+    641,
+    803
+  ],
+  "0-3": [
+    "cloakroom-toilet-westhoughton-4",
+    694,
+    1259
+  ],
+  "0-4": [
+    "cloakroom-toilet-westhoughton-5",
+    1162,
+    1550
+  ],
+  "0-5": [
+    "cloakroom-toilet-westhoughton-6",
+    1162,
+    1550
+  ],
+  "1-0": [
+    "bathroom-walk-in-westhoughton-1",
+    1162,
+    1550
+  ],
+  "1-1": [
+    "bathroom-walk-in-westhoughton-2",
+    946,
+    1259
+  ],
+  "1-2": [
+    "bathroom-walk-in-westhoughton-3",
+    946,
+    1243
+  ],
+  "1-3": [
+    "bathroom-walk-in-westhoughton-4",
+    946,
+    1259
+  ],
+  "1-4": [
+    "bathroom-walk-in-westhoughton-5",
+    946,
+    706
+  ],
+  "1-5": [
+    "bathroom-walk-in-westhoughton-6",
+    946,
+    563
+  ],
+  "1-6": [
+    "bathroom-walk-in-westhoughton-7",
+    1580,
+    1185
+  ],
+  "1-7": [
+    "bathroom-walk-in-westhoughton-8",
+    1580,
+    1185
+  ],
+  "1-8": [
+    "bathroom-walk-in-westhoughton-9",
+    1580,
+    1185
+  ],
+  "2-0": [
+    "ensuite-westhoughton-1",
+    1162,
+    1550
+  ],
+  "2-1": [
+    "ensuite-westhoughton-2",
+    946,
+    1259
+  ],
+  "2-2": [
+    "ensuite-westhoughton-3",
+    946,
+    1259
+  ],
+  "2-3": [
+    "ensuite-westhoughton-4",
+    946,
+    706
+  ],
+  "2-4": [
+    "ensuite-westhoughton-5",
+    1162,
+    1550
+  ],
+  "2-5": [
+    "ensuite-westhoughton-6",
+    1162,
+    1550
+  ],
+  "3-0": [
+    "bathroom-bromley-cross-1",
+    1162,
+    1550
+  ],
+  "3-1": [
+    "bathroom-bromley-cross-2",
+    1162,
+    1550
+  ],
+  "3-2": [
+    "bathroom-bromley-cross-3",
+    1162,
+    1550
+  ],
+  "3-3": [
+    "bathroom-bromley-cross-4",
+    1162,
+    1550
+  ],
+  "4-0": [
+    "bathroom-led-bolton-1",
+    640,
+    853
+  ],
+  "4-1": [
+    "bathroom-led-bolton-2",
+    640,
+    853
+  ],
+  "4-2": [
+    "bathroom-led-bolton-3",
+    640,
+    853
+  ],
+  "4-3": [
+    "bathroom-led-bolton-4",
+    640,
+    853
+  ],
+  "4-4": [
+    "bathroom-led-bolton-5",
+    640,
+    853
+  ],
+  "5-0": [
+    "bathroom-black-salford-1",
+    720,
+    960
+  ],
+  "5-1": [
+    "bathroom-black-salford-2",
+    720,
+    960
+  ],
+  "5-2": [
+    "bathroom-black-salford-3",
+    720,
+    542
+  ],
+  "5-3": [
+    "bathroom-black-salford-4",
+    720,
+    960
+  ],
+  "6-0": [
+    "cloakroom-grey-walkden-1",
+    750,
+    994
+  ],
+  "6-1": [
+    "cloakroom-grey-walkden-2",
+    750,
+    994
+  ],
+  "6-2": [
+    "cloakroom-grey-walkden-3",
+    750,
+    994
+  ],
+  "6-3": [
+    "cloakroom-grey-walkden-4",
+    750,
+    994
+  ],
+  "7-0": [
+    "bathroom-brass-shower-salford-1",
+    633,
+    980
+  ],
+  "7-1": [
+    "bathroom-brass-shower-salford-2",
+    739,
+    980
+  ],
+  "7-2": [
+    "bathroom-brass-shower-salford-3",
+    739,
+    549
+  ],
+  "8-0": [
+    "bathroom-olive-westhoughton-1",
+    739,
+    982
+  ],
+  "8-1": [
+    "bathroom-olive-westhoughton-2",
+    739,
+    982
+  ],
+  "8-2": [
+    "bathroom-olive-westhoughton-3",
+    739,
+    551
+  ],
+  "8-3": [
+    "bathroom-olive-westhoughton-4",
+    739,
+    551
+  ],
+  "9-0": [
+    "bathroom-copper-walkden-1",
+    739,
+    984
+  ],
+  "9-1": [
+    "bathroom-copper-walkden-2",
+    739,
+    554
+  ],
+  "10-0": [
+    "bathroom-marble-walls-bolton-1",
+    1162,
+    1550
+  ],
+  "10-1": [
+    "bathroom-marble-walls-bolton-2",
+    1162,
+    1550
+  ],
+  "10-2": [
+    "bathroom-marble-walls-bolton-3",
+    1046,
+    1395
+  ],
+  "10-3": [
+    "bathroom-marble-walls-bolton-4",
+    861,
+    1148
+  ],
+  "10-4": [
+    "bathroom-marble-walls-bolton-5",
+    1162,
+    1550
+  ],
+  "10-5": [
+    "bathroom-marble-walls-bolton-6",
+    1152,
+    1536
+  ],
+  "11-0": [
+    "bathroom-grey-tiles-bolton-1",
+    1162,
+    1550
+  ],
+  "11-1": [
+    "bathroom-grey-tiles-bolton-2",
+    1433,
+    1075
+  ],
+  "11-2": [
+    "bathroom-grey-tiles-bolton-3",
+    1350,
+    1013
+  ],
+  "11-3": [
+    "bathroom-grey-tiles-bolton-4",
+    900,
+    1200
+  ],
+  "12-0": [
+    "bathroom-wall-panels-bolton-1",
+    739,
+    986
+  ],
+  "12-1": [
+    "bathroom-wall-panels-bolton-2",
+    1162,
+    1550
+  ],
+  "12-2": [
+    "bathroom-wall-panels-bolton-3",
+    718,
+    730
+  ],
+  "12-3": [
+    "bathroom-wall-panels-bolton-4",
+    739,
+    986
+  ],
+  "13-0": [
+    "bathroom-walk-in-shower-salford-1",
+    1580,
+    1185
+  ],
+  "13-1": [
+    "bathroom-walk-in-shower-salford-2",
+    1332,
+    1200
+  ],
+  "13-2": [
+    "bathroom-walk-in-shower-salford-3",
+    1580,
+    1185
+  ],
+  "13-3": [
+    "bathroom-walk-in-shower-salford-4",
+    1580,
+    1185
+  ],
+  "13-4": [
+    "bathroom-walk-in-shower-salford-5",
+    1162,
+    1550
+  ],
+  "13-5": [
+    "bathroom-walk-in-shower-salford-6",
+    1580,
+    1185
+  ]
+}
