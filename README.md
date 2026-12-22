@@ -1,6 +1,6 @@
 # Bolton Bathroom Fitters
 
-Independent review build for Adrian's bathroom fitting work. The public domain and existing AE website have not been changed.
+The website at https://boltonbathroomfitters.uk/.
 
 ## Review
 
@@ -38,11 +38,8 @@ If `FORM_KEY` is empty the form posts to `/api/enquiry`, which only exists on Cl
 
 ## Publishing
 
-The public site is the `dist` folder only. Never publish the repository root.
+Every push to `main` builds the site, runs the checks and publishes the `dist` folder with GitHub Pages (`.github/workflows/publish.yml`). If a check fails, the live site stays as it was.
 
-- **Current Apache hosting:** put the contents of `dist`, including the hidden `.htaccess`, in the web root after backing up WordPress. DNS and email stay as they are.
-- **Cloudflare Pages:** build command `python src/build.py && python check.py`, output `dist`. Set `WEB3FORMS_ACCESS_KEY` as a secret. The domain must move to Cloudflare DNS, so copy the mail records first.
+Repository settings, owner only: Pages source is **GitHub Actions**, custom domain is `boltonbathroomfitters.uk`, **Enforce HTTPS** is on.
 
-After switching: send one approved test enquiry, check the old ad links, then submit the sitemap in Search Console.
-
-The main AE website lives in a separate repository and is not part of this project.
+`dist/.htaccess` is only for Apache hosting, and `functions/` only for Cloudflare Pages. GitHub Pages uses neither.
